@@ -1,0 +1,200 @@
+/* Setting font family and background for the entire body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(./images/pexels-karolina-grabowska-4590785.jpg);
+    background-color: #cccccc;
+
+}
+
+/* Styling for the header */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Main container styles */
+#container {
+
+    width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(247, 245, 245, 0.768);
+
+}
+
+/* Content area styles */
+#content {
+
+    padding: 1.5rem;
+    align-items: center;
+
+
+}
+
+/* Main section styles */
+main {
+
+    width: 62%;
+
+}
+
+/* Masthead styles */
+#masthead {
+
+    padding: 1.5rem;
+
+}
+
+/* Navigation link styles */
+nav a {
+
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: rgb(167, 101, 101);
+    padding: 1rem;
+}
+
+/* Navigation list styles */
+nav li {
+
+    list-style: none;
+    padding: 0;
+    display: inline-block;
+}
+
+/* Hover effect for navigation links */
+nav li a:hover {
+    color: rgb(208, 218, 19);
+}
+
+/* Article title styles */
+article h1 {
+
+    font-size: 2rem;
+    margin: 0;
+    border-bottom: 1px solid #7F7B82;
+    text-align: center;
+
+}
+
+/* Subsection title styles */
+article h2 {
+
+    font-size: 1.2rem;
+    margin: 0;
+    border-bottom: 1px solid #7F7B82;
+
+}
+
+/* Article body styles */
+.article-body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5rem;
+
+}
+
+
+/* Article footer styles */
+.article-footer {
+
+    text-align: right;
+    margin-bottom: 4rem;
+
+}
+
+/* Styling for links in the article footer */
+.article-footer a {
+
+    color: white;
+    background-color: rgb(167, 101, 101);
+    padding: 1rem;
+    text-decoration: none;
+
+}
+
+/* Author paragraph styles */
+.author {
+    margin-top: 0;
+
+}
+
+/* Sidebar styles */
+aside {
+    width: 35%;
+    padding: 1.5rem;
+
+}
+
+/* Styling for content in the sidebar */
+aside div {
+
+    padding: 1rem;
+    border: 1px solid #BFACB5;
+
+}
+
+/* Styling for content in the sidebar */
+aside a {
+
+    text-decoration: none;
+    color: rgb(167, 101, 101);
+
+}
+
+/* List item styles in the sidebar */
+aside li {
+
+    margin: 1rem;
+
+}
+
+/* Footer styles */
+footer {
+
+    color: rgb(167, 101, 101);
+    background-color: white;
+    text-align: center;
+    padding: 20px 0;
+
+}
+
+/* Link styles in the footer */
+footer a {
+
+    color: rgb(167, 101, 101);
+    text-decoration: none
+}
+
+/* Flexbox layout for the content section */
+.content {
+    display: flex;
+}
+
+/* Image styles within the article body */
+#Aline img {
+    float: left;
+    margin: 10px;
+}
+
+/* Citation styles */
+.citation {
+    margin-bottom: 10px;
+
+}
+
+.citation li {
+    padding-bottom: 15px
+}
+
+/* Styles for the bibliography photo in the sidebar */
+#bibliography-photo {
+    border: none;
+    padding: 1rem;
+
+}
+
+/* Heading styles within the sidebar */
+.Contents h2 {
+    text-align: center;
+}
